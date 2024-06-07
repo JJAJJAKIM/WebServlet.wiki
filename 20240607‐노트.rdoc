@@ -1,0 +1,2 @@
+JSP 파일 언어 인코딩
+ <%@ page language="java" contentType="text/html; charset=UTF-8" pageEncoding="UTF-8"%>
