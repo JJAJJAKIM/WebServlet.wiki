@@ -1,0 +1,2 @@
+HTML-FORM tag
+ form action = "이동할 페이지" 그리고 반드시 아래 "submit"이 와야한다.
